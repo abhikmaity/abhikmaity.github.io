@@ -1,42 +1,61 @@
-# Abhik Maity — Developer Portfolio
+# Abhik Maity — Developer
 
-A lightweight, responsive static portfolio built with HTML, CSS and vanilla JavaScript.
+**Designing. Developing. Building for the web.**
 
-## Run locally
-Open `index.html` in a browser. For the most reliable local testing, use any simple static server (for example, Python's built-in server):
+Welcome to my personal portfolio — a digital space showcasing who I am, what I build, the technologies I work with, and what I'm currently exploring.
 
-```bash
-python -m http.server 8000
-```
+Built around a minimalist design philosophy, the website combines refined typography, subtle interactions, thoughtful animations, and a clean visual identity.
 
-Then visit `http://localhost:8000`.
+<img width="1360" height="768" alt="image" src="https://github.com/user-attachments/assets/e28ee3ed-06e4-473a-a52f-95652919e931" />
 
-## Add your photograph
-Your supplied portrait is included as `abhik-photo.webp` and is already used in the hero section.
 
-## GitHub projects
-The Work section fetches public repositories from the GitHub REST API for `abhikmaity`. It sorts by last update, shows language, description, fork status and date, caches successful results in local storage for six hours, and falls back to cached data if GitHub is unavailable. No token is used.
+## About
 
-## Currently Building
-To publish a project in this section:
+I'm Abhik Maity, a developer interested in web development, programming, and creating meaningful digital experiences.
 
-1. Create a **public** repository under `abhikmaity`.
-2. Add the repository topic `currently-building` in the repository's About/settings area.
-3. Add a README using this simple format:
+I enjoy turning ideas into functional, visually engaging websites and web applications, with a focus on frontend development and modern web technologies.
 
-```md
-# Project Name
-A short one-line description of what it does.
-Status: Building the first version
-```
+## Highlights
 
-The site searches for the topic and reads the repository README. If it cannot find a matching repository or README, it keeps the designed empty state. Keep only one repository tagged `currently-building` if you want a single featured item.
+- **Minimalist Interface** — Clean, editorial-inspired design with carefully considered details.
+- **Responsive Design** — Optimized for desktop, tablet, and mobile.
+- **Light & Dark Mode** — Seamless theme switching.
+- **GitHub Integration** — Dynamic display of my public repositories.
+- **Currently Building** — A look at what I'm working on.
+- **Smooth Interactions** — Subtle animations, section transitions, and interactive elements.
+- **Custom Visual Identity** — Personal photography, AM branding, and a subtle dotted-grid background.
+- **Direct Contact** — Quick email-copy functionality.
 
-## Deploy
-This is a static site and can be hosted on GitHub Pages, Netlify, Cloudflare Pages or any static host. No backend or build step is required.
+## Technologies
 
-## Notes
-- Theme choice persists in local storage; otherwise the visitor's system preference is used.
-- Reduced-motion preferences are respected.
-- Contact uses a `mailto:` link.
-- All project content is fetched from public GitHub data; no fake projects are included.
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/GitHub_API-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub API"/>
+</p>
+
+## Explore
+
+- **About** — A little about me.
+- **Work** — My projects and GitHub repositories.
+- **Building** — What I'm currently working on.
+- **Contact** — Get in touch.
+
+## Find Me Elsewhere
+
+- **GitHub:** [@abhikmaity](https://github.com/abhikmaity)
+- **Instagram:** [@abhik.m4ity](https://instagram.com/abhik.m4ity)
+- **Email:** [abhikmaity418@gmail.com](mailto:abhikmaity418@gmail.com)
+
+---
+
+<p align="center">
+  <strong>ABHIK MAITY</strong>
+  <br/>
+  Developer · Web Enthusiast · Creator
+  <br/><br/>
+  <sub>Designed with intention. Built with curiosity.</sub>
+  <br/>
+  <sub>© 2026 Abhik Maity. All rights reserved.</sub>
+</p>
