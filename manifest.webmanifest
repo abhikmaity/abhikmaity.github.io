@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Abhik Maity — Developer Portfolio",
+  "short_name": "Abhik Maity",
+  "description": "The personal portfolio of Abhik Maity, showcasing web development work, skills and current projects.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f1f0ec",
+  "theme_color": "#f1f0ec",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
