@@ -1,0 +1,13 @@
+/* TEAM */
+Name: Abhik Maity
+Role: Developer
+Website: https://abhikmaity.github.io/
+GitHub: https://github.com/abhikmaity
+Instagram: https://instagram.com/abhik.m4ity
+
+/* SITE */
+Last update: 2026-12-20
+Standards: HTML5, CSS3, JavaScript
+Hosting: GitHub Pages
+Fonts: Manrope and DM Mono via Google Fonts
+Privacy: No advertising scripts or analytics trackers are intentionally included.
