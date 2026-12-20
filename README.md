@@ -26,6 +26,28 @@ I enjoy turning ideas into functional, visually engaging websites and web applic
 - **Custom Visual Identity** — Personal photography, AM branding, and a subtle dotted-grid background.
 - **Direct Contact** — Quick email-copy functionality.
 
+
+## Repository Structure
+
+```text
+.
+├── index.html                 # Portfolio page and SEO metadata
+├── robots.txt                 # Crawler directives
+├── sitemap.xml                # Search-engine sitemap
+├── favicon.svg                # Original scalable favicon
+├── favicon.png                # PNG favicon for search/browser support
+├── googlef536eb5614cb5f89.html # Google Search Console verification
+├── BingSiteAuth.xml            # Bing Webmaster verification
+└── assets/
+    ├── css/
+    │   └── styles.css          # Layout, responsive styles and visual design
+    ├── js/
+    │   └── script.js           # Interactions, animations and GitHub integration
+    └── images/
+        ├── abhik-photo.webp    # Portfolio portrait
+        └── portrait-placeholder.svg
+```
+
 ## Technologies
 
 <p>
