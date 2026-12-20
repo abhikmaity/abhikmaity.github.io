@@ -33,6 +33,12 @@ I enjoy turning ideas into functional, visually engaging websites and web applic
 .
 ├── index.html                 # Portfolio page and SEO metadata
 ├── robots.txt                 # Crawler directives
+├── manifest.webmanifest       # Browser site metadata
+├── 404.html                   # Custom not-found page
+├── humans.txt                 # Site credits and technology notes
+├── .nojekyll                  # Keep static asset paths untouched
+├── docs/
+│   └── MAINTENANCE.md          # Content and SEO maintenance notes
 ├── sitemap.xml                # Search-engine sitemap
 ├── favicon.svg                # Original scalable favicon
 ├── favicon.png                # PNG favicon for search/browser support
@@ -81,3 +87,8 @@ I enjoy turning ideas into functional, visually engaging websites and web applic
   <br/>
   <sub>© 2026 Abhik Maity. All rights reserved.</sub>
 </p>
+
+
+## Site Quality
+
+The portfolio includes semantic page structure, descriptive metadata, canonical URL, Person and WebSite structured data, a crawler-accessible sitemap, a custom not-found page, and a responsive layout. Search engines choose the final title, description, and display treatment; these signals help them understand the site but do not guarantee a particular ranking or snippet.
