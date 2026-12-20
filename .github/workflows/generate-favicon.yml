@@ -1,0 +1,30 @@
+name: Generate Google-compatible favicon
+
+on:
+  push:
+    paths:
+      - ".github/workflows/generate-favicon.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+      - name: Convert original SVG to a 96px PNG
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+          rsvg-convert --width 96 --height 96 favicon.svg > favicon.png
+          file favicon.png
+      - name: Commit PNG and remove temporary workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm .github/workflows/generate-favicon.yml
+          git add favicon.png .github/workflows/generate-favicon.yml
+          git commit -m "Add 96px PNG favicon for Google Search"
+          git push
