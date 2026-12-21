@@ -18,14 +18,26 @@
   document.getElementById('year').textContent = new Date().getFullYear();
   const menuToggle = document.getElementById('menuToggle');
   const mobileNav = document.getElementById('mobileNav');
-  menuToggle?.addEventListener('click', () => {
-    const open = mobileNav.classList.toggle('open');
+  const setMobileMenu = open => {
+    if (!menuToggle || !mobileNav) return;
+    mobileNav.classList.toggle('open', open);
     menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
     menuToggle.innerHTML = open ? 'Close <span>×</span>' : 'Menu <span>＋</span>';
+    mobileNav.setAttribute('aria-hidden', String(!open));
+  };
+  menuToggle?.addEventListener('click', () => setMobileMenu(menuToggle.getAttribute('aria-expanded') !== 'true'));
+  mobileNav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMobileMenu(false)));
+  document.addEventListener('click', event => {
+    if (mobileNav?.classList.contains('open') && !mobileNav.contains(event.target) && !menuToggle?.contains(event.target)) setMobileMenu(false);
   });
-  mobileNav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    mobileNav.classList.remove('open'); menuToggle.setAttribute('aria-expanded', 'false'); menuToggle.innerHTML = 'Menu <span>＋</span>';
-  }));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileNav?.classList.contains('open')) {
+      setMobileMenu(false);
+      menuToggle?.focus();
+    }
+  });
+  setMobileMenu(false);
 
   // Reveal elements as they enter the viewport; reduced-motion users see content immediately.
   const revealEls = [...document.querySelectorAll('.reveal')];
