@@ -76,7 +76,7 @@
   const CACHE_KEY = 'abhik-public-repos-v1';
   const CACHE_MAX_AGE = 1000 * 60 * 60 * 6;
   const renderRepos = repos => {
-    const sorted = [...repos].sort((a,b) => new Date(b.updated_at) - new Date(a.updated_at));
+    const sorted = [...repos].filter(repo => repo.name.toLowerCase() !== 'abhikflow').sort((a,b) => new Date(b.updated_at) - new Date(a.updated_at));
     if (!sorted.length) {
       status.textContent = 'NO PUBLIC REPOSITORIES FOUND';
       list.innerHTML = '<div class="repo-empty">Nothing public here just yet. New work will appear automatically when public repositories are added to GitHub.</div>';
